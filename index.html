@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DogRoutine — Terms of Use</title>
+<meta name="description" content="DogRoutine terms of use. Local-first dog care app.">
+<style>
+:root {
+  --bg: #0A0D14;
+  --bg-elev: #141822;
+  --amber: #F5A524;
+  --amber-soft: #FFC875;
+  --amber-glow: rgba(245, 165, 36, 0.18);
+  --text: #E8ECF3;
+  --text-muted: #9CA3AF;
+  --border: rgba(245, 165, 36, 0.14);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  min-height: 100vh;
+  padding: 56px 24px 72px;
+  background-image: radial-gradient(ellipse 80% 50% at top, var(--amber-glow) 0%, transparent 60%);
+}
+.container { max-width: 680px; margin: 0 auto; }
+.hero { text-align: center; margin-bottom: 48px; }
+.mascot {
+  font-size: 64px;
+  margin-bottom: 16px;
+  filter: drop-shadow(0 0 24px var(--amber-glow));
+  display: inline-block;
+  animation: breath 3.5s ease-in-out infinite;
+}
+@keyframes breath {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+h1 {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #FFFFFF 0%, var(--amber-soft) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.subtitle { color: var(--text-muted); font-size: 15px; letter-spacing: 0.01em; }
+.section {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 18px;
+  transition: border-color 0.2s ease;
+}
+.section:hover { border-color: rgba(245, 165, 36, 0.28); }
+.section h2 {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--amber);
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+}
+.section p { color: var(--text); font-size: 15px; }
+.section p + p { margin-top: 12px; }
+.section ul { margin-top: 10px; padding-left: 20px; }
+.section ul li { margin-bottom: 6px; font-size: 15px; }
+.muted { color: var(--text-muted); font-size: 14px; }
+strong { color: var(--amber-soft); font-weight: 600; }
+a { color: var(--amber); text-decoration: none; border-bottom: 1px solid transparent; transition: border-color 0.15s ease; }
+a:hover { border-bottom-color: var(--amber); }
+.footer {
+  text-align: center;
+  margin-top: 48px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+.footer-links {
+  margin-top: 8px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.disclaimer-box {
+  background: linear-gradient(135deg, rgba(245, 165, 36, 0.08) 0%, rgba(245, 165, 36, 0.02) 100%);
+  border: 1px solid rgba(245, 165, 36, 0.22);
+}
+@media (max-width: 600px) {
+  body { padding: 36px 16px 56px; }
+  h1 { font-size: 26px; }
+  .section { padding: 22px; border-radius: 16px; }
+  .mascot { font-size: 54px; }
+}
+</style>
+</head>
+<body>
+<main class="container">
+  <header class="hero">
+    <div class="mascot">🐕</div>
+    <h1>Terms of Use</h1>
+    <p class="subtitle">DogRoutine · Last updated April 20, 2026</p>
+  </header>
+
+  <section class="section">
+    <h2>Acceptance</h2>
+    <p>By downloading or using DogRoutine, you agree to these terms. If you don't agree, please don't use the app.</p>
+  </section>
+
+  <section class="section">
+    <h2>Description</h2>
+    <p>DogRoutine is a dog care routine tracker that helps you manage daily tasks, reminders, and health routines for your dog — including walks, feeding, medication, vet visits, training, grooming, and more.</p>
+  </section>
+
+  <section class="section">
+    <h2>Subscriptions &amp; In-App Purchases</h2>
+    <p>DogRoutine offers optional premium access through in-app purchases:</p>
+    <ul>
+      <li><strong>Monthly</strong> — auto-renewing subscription</li>
+      <li><strong>Yearly</strong> — auto-renewing subscription</li>
+      <li><strong>Lifetime</strong> — one-time purchase, permanent access</li>
+    </ul>
+    <p>Premium unlocks all 12 care routine types, removes banner ads, and supports ongoing development.</p>
+    <p class="muted">Payments are processed by Apple via the App Store. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel subscriptions in <em>iOS Settings → Apple ID → Subscriptions</em>. Any unused portion of a free trial is forfeited when purchasing a subscription.</p>
+  </section>
+
+  <section class="section">
+    <h2>Your Data</h2>
+    <p>All data you enter (dog profiles, routines, photos, health notes) is stored <strong>locally on your device</strong>. The developer does not collect or transmit your data. You are responsible for backing up your device if you wish to preserve your data.</p>
+    <p class="muted">If you delete the app, your data is deleted with it.</p>
+  </section>
+
+  <section class="section disclaimer-box">
+    <h2>Veterinary Disclaimer</h2>
+    <p>DogRoutine is a <strong>reminder and tracking tool only</strong>. It does not provide veterinary, medical, or professional advice. The content in this app is for general informational and organizational purposes.</p>
+    <p>Always consult a qualified veterinarian for concerns regarding your dog's health, medication, diet, or behavior. Never delay seeking professional veterinary advice because of information in this app.</p>
+  </section>
+
+  <section class="section">
+    <h2>Limitation of Liability</h2>
+    <p>DogRoutine is provided <strong>"as is"</strong> without warranties of any kind, express or implied. The developer assumes no liability for any damages, losses, or consequences arising from the use of this app, including but not limited to missed reminders, data loss, or device issues.</p>
+  </section>
+
+  <section class="section">
+    <h2>Changes to These Terms</h2>
+    <p>We may update these terms from time to time. Continued use of the app after changes are posted constitutes acceptance of the updated terms.</p>
+  </section>
+
+  <section class="section">
+    <h2>Contact</h2>
+    <p>Questions about these terms? Reach us at <a href="mailto:onur.appdev@gmail.com">onur.appdev@gmail.com</a>.</p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 DogRoutine</p>
+    <div class="footer-links">
+      <a href="https://onurappdev.github.io/dogroutine-privacy/">Privacy Policy</a>
+      <a href="https://onurappdev.github.io/dogroutine-support/">Support</a>
+    </div>
+  </footer>
+</main>
+</body>
+</html>
